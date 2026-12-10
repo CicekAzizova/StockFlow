@@ -2,6 +2,17 @@
 
 ![Tests](https://github.com/CicekAzizova/StockFlow/actions/workflows/tests.yml/badge.svg)
 
+> **This is the first version of TrackShop.**
+>
+> The product has moved a long way since this code. It was rebuilt in SwiftUI with
+> its own design system, a REST API on PostgreSQL, separate roles for the owner and
+> sales associates, four languages and a full dark mode. That version is currently
+> in App Store review and its source lives in a private repository.
+>
+> This repository is kept as the starting point of the project.
+>
+> Product site: **[trackshopapp.com](https://trackshopapp.com)** · Case study, screens and design system: **[trackshopapp.com/portfolio.html](https://trackshopapp.com/portfolio.html)**
+
 StockFlow is an inventory and sales management app for small stores, built with SwiftUI.
 A store **owner** manages products, the sales team and sales reports.
 A **sales associate** scans products and records sales.
@@ -110,12 +121,10 @@ open StockFlow/StockFlow.xcodeproj
 Select an iPhone simulator and press `Cmd + R`. The simulator connects to `http://localhost:3000` automatically.
 
 ### Test accounts
-| Role | Email | Password |
-|------|-------|----------|
-| Owner | owner@gmail.com | 123456 |
-| Sales associate | seller2@test.com | 1234567 |
+Register a new owner account from the app's sign-up screen, then add a
+sales associate from the Team screen.
 
 ### Real device (optional)
 Barcode scanning needs a real device (the simulator has no camera; use manual SKU entry there).
 Set your Mac's address in `StockFlow/Core/Config/AppConfig.swift`, either its IP (`ipconfig getifaddr en0`) or its Bonjour name (`<LocalHostName>.local`, see `scutil --get LocalHostName`).
-The iPhone and the Mac must be on the same
+The iPhone and the Mac must be on the same Wi-Fi network.
