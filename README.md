@@ -6,12 +6,12 @@
 >
 > The product has moved a long way since this code. It was rebuilt in SwiftUI with
 > its own design system, a REST API on PostgreSQL, separate roles for the owner and
-> sales associates, four languages and a full dark mode. That version is currently
-> in App Store review and its source lives in a private repository.
+> sales associates, four languages and a full dark mode. **That version is now live
+> on the App Store** and its source lives in a private repository.
 >
 > This repository is kept as the starting point of the project.
 >
-> Product site: **[trackshopapp.com](https://trackshopapp.com)** · Case study, screens and design system: **[trackshopapp.com/portfolio.html](https://trackshopapp.com/portfolio.html)**
+> **[TrackShop on the App Store](https://apps.apple.com/app/trackshop/id6840905740)** · Product site: **[trackshopapp.com](https://trackshopapp.com)** · Case study, screens and design system: **[trackshopapp.com/portfolio.html](https://trackshopapp.com/portfolio.html)**
 
 StockFlow is an inventory and sales management app for small stores, built with SwiftUI.
 A store **owner** manages products, the sales team and sales reports.
